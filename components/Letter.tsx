@@ -2,6 +2,7 @@ import { memories } from "@/data/memories";
 import { MemorySection } from "@/components/MemorySection";
 import { SecretMessage } from "@/components/SecretMessage";
 import { Signature } from "@/components/Signature";
+import { WhatILoveTheMost } from "./WhatILoveTheMost";
 
 export function Letter() {
   return (
@@ -15,8 +16,7 @@ export function Letter() {
           Today&apos;s your birthday, the 8th of December. And I&apos;m so excited.
           We met on the 23rd of Nov, and in just a couple hours we synced in a weird but beautiful way.
           In the few days
-          I&apos;ve spent with you, I&apos;m sure it&apos;s going to be a
-          day of thinking, reflecting, calculating and flexing. But before you go about your day, I want to show
+          I&apos;ve spent with you, I can already tell it would be a day of introspection, reflecting, and well deserved flexing. But before you go about your lovely day, I want to show
           you how great a year this has been.
         </p>
       </header>
@@ -25,6 +25,7 @@ export function Letter() {
         <MemorySection key={memory.id} memory={memory} />
       ))}
 
+      <WhatILoveTheMost />
       <SecretMessage />
       <Signature />
     </article>
