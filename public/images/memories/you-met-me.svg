@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1200" fill="none">
-  <rect width="960" height="1200" fill="#E7EDDF"/>
-  <rect x="48" y="48" width="864" height="1104" fill="#F4F1E8"/>
-  <path d="M392 742c-2-86-4-168 8-248 10-66 62-112 128-102 52 8 88 52 86 106-2 72-6 138-8 208" stroke="#547B4D" stroke-width="22" stroke-linecap="round" opacity=".45"/>
-  <path d="M428 548c-62-18-112 28-102 86 8 48 52 72 96 58" stroke="#547B4D" stroke-width="18" stroke-linecap="round" opacity=".45"/>
-  <path d="M548 492c58-34 118 8 108 72-8 52-56 74-100 54" stroke="#547B4D" stroke-width="18" stroke-linecap="round" opacity=".45"/>
-  <path d="M368 768c56 24 168 28 236-8" stroke="#547B4D" stroke-width="10" stroke-linecap="round" opacity=".4"/>
-  <text x="480" y="920" text-anchor="middle" fill="#547B4D" font-family="Georgia, serif" font-size="28" opacity=".7">A photograph of us belongs here</text>
-</svg>
